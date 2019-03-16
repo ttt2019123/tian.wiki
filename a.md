@@ -1,0 +1,7 @@
+![为了防止和谐 安卓用户建议下载APP](https://pic.baidu.com.baidu-taobao-av.com/xinpic/20181214/20181214164735_95308.png)
+## [安卓APP下载 永远找得到家](https://bb55.tv/youku.com/m.baidu.com/guaziapp.apk)
+## [安卓APP下载 永远找得到家](https://bb55.tv/youku.com/m.baidu.com/guaziapp.apk)
+## [IOS 网址访问通道](https://ff.baidu.com.www-baidufa-com.com)
+## [IOS 网址访问通道](https://ff.baidu.com.www-baidufa-com.com)
+## [电脑版 网址访问通道](https://ff.baidu.com.www-baidufa-com.com)
+## [电脑版 网址访问通道](https://ff.baidu.com.www-baidufa-com.com)
